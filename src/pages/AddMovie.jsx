@@ -1,6 +1,8 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { toast } from "react-toastify"; // Ensure this is imported
+import { toast } from "react-toastify";
+// Updated path: ../ goes up one level from 'pages' to 'src'
+import api from "../services/api"; 
 
 function AddMovie() {
   const navigate = useNavigate(); 
@@ -26,24 +28,15 @@ function AddMovie() {
     e.preventDefault();
     setIsSaving(true); 
 
-    fetch("http://localhost:5000/movies", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
+    // Using the 'api' instance from api.js
+    api.post("/movies", {
         ...formData,
         rating: Number(formData.rating),
         attractions: [] 
-      })
     })
-    .then((res) => {
-      if (res.ok) {
-        // 🔥 This is where the successful toast belongs
-        toast.success("🚀 Movie added successfully!"); 
-        navigate("/destinations"); 
-      } else {
-        toast.error("❌ Failed to add movie. Server error.");
-        setIsSaving(false);
-      }
+    .then(() => {
+      toast.success("🚀 Movie added successfully!"); 
+      navigate("/destinations"); 
     })
     .catch((err) => {
       console.error("POST Error Matrix Log:", err);
