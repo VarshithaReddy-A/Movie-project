@@ -1,0 +1,316 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "pZYuGKp2VCk"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "pI7i6eAR3Mo"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "-7vewTGkrZg"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "UmL0u87ZKVQ"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "zo6O45AWOmY"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "7Urzze9NygU"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "FpnfqzDeEdU"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "-hBeAl-4XNY"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "12345",
+      "id": "xIx_mEvmkhQ"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "2xJD8tTQ5JY"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "-0dy48FNjjs"
+    },
+    {
+      "name": "Amireddy varshitha",
+      "email": "varshithaamireddy2006@gmail.com",
+      "password": "1234",
+      "id": "TfqWthmhZ5o"
+    },
+    {
+      "name": "Amireddy Vamsi",
+      "email": "vamsi@gmail.com",
+      "password": "1234",
+      "id": "TOUGcVU-jYo"
+    }
+  ],
+  "movies": [
+    {
+      "id": "2",
+      "name": "Stranger Things",
+      "country": "Netflix",
+      "category": "Drama / Sci-Fi",
+      "budget": "High",
+      "image": "https://wallpapercave.com/wp/wp2228867.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/BKLI6zAuhiA",
+      "description": "When a young boy vanishes, a small town uncovers a mystery involving secret experiments and terrifying supernatural forces.",
+      "bestTimeToVisit": "July 15, 2016",
+      "duration": "5 Seasons",
+      "rating": 4.7,
+      "price": 30000000,
+      "language": "English",
+      "currency": "USD",
+      "famousFor": "Millie Bobby Brown, Winona Ryder, David Harbour",
+      "weather": "TV-14",
+      "attractions": [
+        "The Upside Down Entry",
+        "Running Up That Hill Scene",
+        "The Eddie Munson Guitar Solo",
+        "The Starcourt Mall Battle"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "From",
+      "country": "Prime Video",
+      "category": "Sci-Fi / Horror / Mystery",
+      "budget": "Premium",
+      "image": "https://worldscreen.com/wp-content/uploads/sites/11/2017/07/SkySciFi-From-0722.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/m0iHLxhY73E",
+      "description": "Unravel the mystery of a nightmarish town in middle America that traps everyone who enters. As the unwilling residents search for a way out, they must also survive the terrifying nocturnal creatures and dark hidden curses.",
+      "bestTimeToVisit": "February 20, 2022",
+      "duration": "3 Seasons (Recent)",
+      "rating": 4.8,
+      "price": 45000000,
+      "language": "English",
+      "currency": "USD",
+      "famousFor": "Harold Perrineau, Catalina Sandino Moreno, Eion Bailey",
+      "weather": "TV-MA",
+      "attractions": [
+        "The Talisman Protection Totem Rule",
+        "The Colony House Night Invasion",
+        "The Faraway Trees Teleportation Mystery",
+        "The Recent Season 3 Cliffhanger Reveal"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Pushpa",
+      "country": "Prime Video",
+      "category": "Action, Crime, Drama",
+      "budget": "High",
+      "image": "https://media.telanganatoday.com/wp-content/uploads/2024/12/pushpa.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/Q1NKMPhP8PY",
+      "description": "Pushpa Raj is a laborer who rises through the ranks of a red sandalwood smuggling syndicate in the late 1990s. He starts out working for a small sum, but dreams of a better life. Pushpa franchise is the Fourth-highest-grossing Indian film franchise.",
+      "bestTimeToVisit": "December 17, 2021",
+      "duration": "2h 59m",
+      "rating": 3.5,
+      "price": 180000000,
+      "language": "Telugu",
+      "currency": "INR",
+      "famousFor": "Allu Arjun, Rashmika Mandanna, Fahadh Faasil",
+      "weather": "UA",
+      "attractions": [
+        "Srivalli Song Signature Step",
+        "The Iconic Thaggede Le Dialogue",
+        "The Red Sandalwood Smuggling Logic Scenes",
+        "The High Voltage Police Confrontation"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "Sita Ramam",
+      "country": "Prime Video",
+      "category": "Drama, Romance, War",
+      "budget": "Medium",
+      "image": "https://filminformation.com/wp-content/uploads/2022/09/sita-ramam-et00329656-30-05-2022-06-32-41.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/horY-iGBHB4",
+      "description": "An orphaned soldier, Lieutenant Ram, receives secret love letters from a girl named Sita. He sets out on a quest to find her and fulfill their timeless love story amidst war and tracking mysteries.",
+      "bestTimeToVisit": "August 5, 2022",
+      "duration": "2h 43m",
+      "rating": 4.6,
+      "price": 30000000,
+      "language": "Telugu",
+      "currency": "INR",
+      "famousFor": "Dulquer Salmaan, Mrunal Thakur, Rashmika Mandanna",
+      "weather": "U",
+      "attractions": [
+        "The Beautiful Letter Reading Narrations",
+        "The Visual Magic of Kashmir Sequences",
+        "Oh Sita Hey Rama Background Score",
+        "The Emotional Climax Twist Reveal"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "Dhurandhar",
+      "country": "Theatre ",
+      "category": "Action, Comedy, Drama",
+      "budget": "High",
+      "image": "https://assets-in.bmscdn.com/discovery-catalog/events/et00452447-lbvbqwsdad-landscape.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/rZ_e-s6VvR4",
+      "description": "The epic powerful saga of Dhurandhar, an unstoppable force who leads his people with absolute authority, breaking down traditional crime syndicates with witty action and powerful mindset.",
+      "bestTimeToVisit": "May 12, 2024",
+      "duration": "2h 30m",
+      "rating": 4.5,
+      "price": 40000000,
+      "language": "Telugu",
+      "currency": "INR",
+      "famousFor": "Mass Ensemble Cast & Power Packed Crew",
+      "weather": "UA",
+      "attractions": [
+        "The Power Packed Character Introduction Scene",
+        "The High Voltage Action Sequence Block",
+        "The Heavy Mass Punch Dialogues Execution",
+        "The Intense Pre-Climax Strategy Face-Off"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "Baahubali: The Beginning",
+      "country": "Netflix / Disney+ Hotstar",
+      "category": "Action, Drama, Fantasy",
+      "budget": "Premium",
+      "image": "https://trendpickle.com/wp-content/uploads/2020/02/3-828x400.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/gon3cU1bdnk",
+      "description": "In ancient Kingdom of Mahishmati, a brave young man Shivudu falls in love with a warrior girl. While helping her, he learns about the epic heroic past of his father Amarendra Baahubali.",
+      "bestTimeToVisit": "July 10, 2015",
+      "duration": "2h 39m",
+      "rating": 4.8,
+      "price": 180000000,
+      "language": "Telugu",
+      "currency": "INR",
+      "famousFor": "Prabhas, Rana Daggubati, Anushka Shetty, Tamannaah",
+      "weather": "UA",
+      "attractions": [
+        "The Epic Waterfall Climbing Scene",
+        "The Grand Kingdom of Mahishmati Reveal",
+        "The Massive Kalakeya War Sequence",
+        "The Mind-Bending Kattappa Killed Baahubali Twist"
+      ]
+    },
+    {
+      "id": "8",
+      "name": "Dark",
+      "country": "Netflix",
+      "category": "Sci-Fi / Mystery / Thriller",
+      "budget": "High",
+      "image": "https://picfiles.alphacoders.com/170/thumb-1920-170956.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/ESEUoa-mz2c",
+      "description": "A missing child sets four families on a frantic hunt for answers as they unearth a mind-bending mystery that spans three generations and a complex web of time travel loops.",
+      "bestTimeToVisit": "June 27, 2017",
+      "duration": "3 Seasons",
+      "rating": 4.9,
+      "price": 60000000,
+      "language": "German / English",
+      "currency": "EUR",
+      "famousFor": "Louis Hofmann, Oliver Masucci, Jördis Triebel",
+      "weather": "TV-MA",
+      "attractions": [
+        "The Winden Caves Wormhole Portal",
+        "The Infinite Sic Mundus Creatus Est Loop",
+        "The Mind-Bending Yellow Raincoat Transitions",
+        "The Masterful Multi-Timeline Family Tree Reveal"
+      ]
+    },
+    {
+      "id": "9",
+      "name": "IT",
+      "country": "HBO Max / Prime Video",
+      "category": "Horror / Supernatural",
+      "budget": "Medium",
+      "image": "https://img1.hulu.com/user/v3/artwork/73dfacd1-46f4-4c14-84a9-ed93c2ae1b12?base_image_bucket_name=image_manager&base_image=07720684-b7de-4bea-9d7f-fbca65973daa&size=1200x630&format=webp&operations=[%7B%22gradient_vector%22:%22(0%2C0%2C0%2C0.5)%7C(0%2C0%2C0%2C0)%7C(0%2C600)%7C(0%2C240)%22%7D%2C%7B%22overlay%22:%7B%22position%22:%22SouthEast%7C(30%2C30)%22%2C%22operations%22:[%7B%22image%22:%22image_manager%7Cb4c76528-a31c-486f-9053-f6b65269007b%22%7D%2C%7B%22resize%22:%22204x204%7Cmax%22%7D%2C%7B%22extent%22:%22204x204%22%7D]%7D%7D%2C]",
+      "teaserUrl": "https://www.youtube.com/embed/xKJmEC5ieOk",
+      "description": "In the town of Derry, a group of bullied kids band together to destroy a shape-shifting monster, which disguises itself as a terrifying clown named Pennywise and preys on children's fears.",
+      "bestTimeToVisit": "September 8, 2017",
+      "duration": "2h 15m",
+      "rating": 4.4,
+      "price": 35000000,
+      "language": "English",
+      "currency": "USD",
+      "famousFor": "Bill Skarsgård, Jaeden Martell, Finn Wolfhard",
+      "weather": "R",
+      "attractions": [
+        "The Rainy Day Paper Boat Storm Drain Scene",
+        "The Creepy Red Balloon Library Chase",
+        "The Neibolt Street Abandoned House Entry",
+        "The Losers Club Sewer Battle Confrontation"
+      ]
+    },
+    {
+      "name": "Interstellar",
+      "country": "Prime Video/ Jio hotstar",
+      "category": "Adventure ",
+      "rating": 4.3,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/Video113/v4/0c/c6/83/0cc68379-6d2b-462e-b3d1-95a68c1758ae/pr_source.lsr/1200x675.jpg",
+      "teaserUrl": "https://www.youtube.com/embed/zSWdZVtXT7E",
+      "description": "nxbjwc",
+      "attractions": [],
+      "id": "FjT1YaezCM8"
+    },
+    {
+      "name": "Wednesday",
+      "country": "Netflix",
+      "category": "Comedy/Crime",
+      "rating": 4,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.1ImwJ8_8UnviGZyLz3rw4wHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "teaserUrl": "https://www.youtube.com/embed/Di310WS8zLk",
+      "description": "Wednesday is an American supernatural mystery comedy[3] television series based on the character Wednesday Addams by Charles Addams. Created by Alfred Gough and Miles Millar, it stars Jenna Ortega as the titular character, with Luis Guzmán and Catherine Zeta-Jones portraying her parents in the series. Four episodes of each season were directed by Tim Burton, who serves as executive producer. The first season revolves around Wednesday Addams, who attempts to solve a murder mystery at her new school.",
+      "attractions": [],
+      "id": "-A3XEk95MOQ"
+    },
+    {
+      "name": "Obsession",
+      "country": "Prime Video",
+      "category": " horror",
+      "rating": 4.1,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.wS29OPlUAlqI57FJcYgunAAAAA?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "teaserUrl": "https://www.youtube.com/embed/gMC8kkwbIQQ",
+      "description": "Obsession is a 2025[b] American supernatural psychological horror film written, directed, and edited by Curry Barker. The film follows Bear (Michael Johnston), a music store employee who buys a supernatural toy that grants his wish for his friend Nikki (Inde Navarrette) to fall in love with him, resulting in horrific consequences. Cooper Tomlinson, Megan Lawless, and Andy Richter appear in supporting roles, and Barker has a voice role.",
+      "attractions": [],
+      "id": "VOlKV0Jl_Uw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
